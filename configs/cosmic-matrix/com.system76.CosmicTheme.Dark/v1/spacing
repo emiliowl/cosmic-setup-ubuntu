@@ -1,0 +1,12 @@
+(
+    space_none: 0,
+    space_xxxs: 2,
+    space_xxs: 4,
+    space_xs: 6,
+    space_s: 8,
+    space_m: 12,
+    space_l: 16,
+    space_xl: 20,
+    space_xxl: 32,
+    space_xxxl: 48,
+)

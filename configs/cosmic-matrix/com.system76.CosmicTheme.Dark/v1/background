@@ -1,0 +1,100 @@
+(
+    base: (
+        red: 0.0,
+        green: 0.0274,
+        blue: 0.0,
+        alpha: 1.0,
+    ),
+    component: (
+        base: (
+            red: 0.0,
+            green: 0.06,
+            blue: 0.01,
+            alpha: 1.0,
+        ),
+        hover: (
+            red: 0.0,
+            green: 0.12,
+            blue: 0.02,
+            alpha: 1.0,
+        ),
+        pressed: (
+            red: 0.0,
+            green: 0.18,
+            blue: 0.03,
+            alpha: 1.0,
+        ),
+        selected: (
+            red: 0.0,
+            green: 0.12,
+            blue: 0.02,
+            alpha: 1.0,
+        ),
+        selected_text: (
+            red: 0.0,
+            green: 1.0,
+            blue: 0.254902,
+            alpha: 1.0,
+        ),
+        focus: (
+            red: 0.0,
+            green: 1.0,
+            blue: 0.254902,
+            alpha: 1.0,
+        ),
+        divider: (
+            red: 0.0,
+            green: 0.56,
+            blue: 0.067,
+            alpha: 0.3,
+        ),
+        on: (
+            red: 0.0,
+            green: 0.95,
+            blue: 0.24,
+            alpha: 1.0,
+        ),
+        disabled: (
+            red: 0.0,
+            green: 0.06,
+            blue: 0.01,
+            alpha: 0.5,
+        ),
+        on_disabled: (
+            red: 0.0,
+            green: 0.5,
+            blue: 0.12,
+            alpha: 0.65,
+        ),
+        border: (
+            red: 0.0,
+            green: 0.56,
+            blue: 0.067,
+            alpha: 1.0,
+        ),
+        disabled_border: (
+            red: 0.0,
+            green: 0.56,
+            blue: 0.067,
+            alpha: 0.5,
+        ),
+    ),
+    divider: (
+        red: 0.0,
+        green: 0.56,
+        blue: 0.067,
+        alpha: 1.0,
+    ),
+    on: (
+        red: 0.0,
+        green: 1.0,
+        blue: 0.254902,
+        alpha: 1.0,
+    ),
+    small_widget: (
+        red: 0.0,
+        green: 0.0274,
+        blue: 0.0,
+        alpha: 0.25,
+    ),
+)

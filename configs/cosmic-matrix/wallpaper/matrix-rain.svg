@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+ Matrix rain wallpaper — static SVG, scales cleanly to any resolution.
+ Designed for use as a COSMIC background on an ultrawide + dual layout.
+ Monochrome phosphor green on pure black; brightness falls off at the top
+ of each column to imitate a "just-fallen" glyph trail.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 1080" width="2560" height="1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style><![CDATA[
+      .bg { fill: #000000; }
+      .gL { font-family: 'JetBrainsMono Nerd Font Mono', 'Noto Sans Mono', monospace; font-size: 18px; }
+      .g1 { fill: #00FF41; opacity: 0.95; }
+      .g2 { fill: #00CC33; opacity: 0.70; }
+      .g3 { fill: #008F11; opacity: 0.55; }
+      .g4 { fill: #006611; opacity: 0.40; }
+      .g5 { fill: #004808; opacity: 0.28; }
+      .g6 { fill: #003300; opacity: 0.18; }
+      .head { fill: #CCFFCC; opacity: 1.0; }
+    ]]></style>
+  </defs>
+  <rect class="bg" width="2560" height="1080"/>
+  <g class="gL">
+    <!-- Column 1 -->
+    <text x="30"  y="40"  class="g6">0</text>
+    <text x="30"  y="70"  class="g5">1</text>
+    <text x="30"  y="100" class="g4">0</text>
+    <text x="30"  y="130" class="g3">カ</text>
+    <text x="30"  y="160" class="g2">タ</text>
+    <text x="30"  y="190" class="g1">ナ</text>
+    <text x="30"  y="220" class="head">ア</text>
+    <!-- Column 2 -->
+    <text x="80"  y="60"  class="g6">ア</text>
+    <text x="80"  y="90"  class="g5">0</text>
+    <text x="80"  y="120" class="g4">1</text>
+    <text x="80"  y="150" class="g3">1</text>
+    <text x="80"  y="180" class="g2">0</text>
+    <text x="80"  y="210" class="g1">ネ</text>
+    <text x="80"  y="240" class="head">ヲ</text>
+    <!-- Column 3 -->
+    <text x="140" y="90"  class="g6">ツ</text>
+    <text x="140" y="120" class="g5">エ</text>
+    <text x="140" y="150" class="g4">0</text>
+    <text x="140" y="180" class="g3">1</text>
+    <text x="140" y="210" class="g2">テ</text>
+    <text x="140" y="240" class="g1">ア</text>
+    <text x="140" y="270" class="head">Z</text>
+    <!-- Column 4 -->
+    <text x="200" y="30"  class="g5">0</text>
+    <text x="200" y="60"  class="g4">1</text>
+    <text x="200" y="90"  class="g3">0</text>
+    <text x="200" y="120" class="g2">ロ</text>
+    <text x="200" y="150" class="g1">レ</text>
+    <text x="200" y="180" class="head">ム</text>
+    <!-- Column 5 -->
+    <text x="260" y="120" class="g6">ミ</text>
+    <text x="260" y="150" class="g5">1</text>
+    <text x="260" y="180" class="g4">0</text>
+    <text x="260" y="210" class="g3">ト</text>
+    <text x="260" y="240" class="g2">1</text>
+    <text x="260" y="270" class="g1">チ</text>
+    <text x="260" y="300" class="head">シ</text>
+    <!-- Column 6 -->
+    <text x="320" y="70"  class="g6">1</text>
+    <text x="320" y="100" class="g5">0</text>
+    <text x="320" y="130" class="g4">1</text>
+    <text x="320" y="160" class="g3">サ</text>
+    <text x="320" y="190" class="g2">コ</text>
+    <text x="320" y="220" class="g1">ケ</text>
+    <text x="320" y="250" class="head">ク</text>
+    <!-- Column 7 -->
+    <text x="380" y="180" class="g6">キ</text>
+    <text x="380" y="210" class="g5">0</text>
+    <text x="380" y="240" class="g4">1</text>
+    <text x="380" y="270" class="g3">カ</text>
+    <text x="380" y="300" class="g2">オ</text>
+    <text x="380" y="330" class="g1">Y</text>
+    <text x="380" y="360" class="head">X</text>
+    <!-- Column 8 -->
+    <text x="440" y="45"  class="g6">W</text>
+    <text x="440" y="75"  class="g5">V</text>
+    <text x="440" y="105" class="g4">U</text>
+    <text x="440" y="135" class="g3">T</text>
+    <text x="440" y="165" class="g2">S</text>
+    <text x="440" y="195" class="g1">R</text>
+    <text x="440" y="225" class="head">Q</text>
+    <!-- Column 9 -->
+    <text x="500" y="150" class="g6">P</text>
+    <text x="500" y="180" class="g5">O</text>
+    <text x="500" y="210" class="g4">N</text>
+    <text x="500" y="240" class="g3">M</text>
+    <text x="500" y="270" class="g2">L</text>
+    <text x="500" y="300" class="g1">K</text>
+    <text x="500" y="330" class="head">J</text>
+    <!-- Column 10 -->
+    <text x="560" y="80"  class="g5">I</text>
+    <text x="560" y="110" class="g4">H</text>
+    <text x="560" y="140" class="g3">G</text>
+    <text x="560" y="170" class="g2">F</text>
+    <text x="560" y="200" class="g1">E</text>
+    <text x="560" y="230" class="head">D</text>
+    <!-- Sparse right half -->
+    <text x="700" y="250" class="g3">ヒ</text>
+    <text x="700" y="280" class="g2">フ</text>
+    <text x="700" y="310" class="g1">ヘ</text>
+    <text x="700" y="340" class="head">ホ</text>
+    <text x="860" y="400" class="g4">0</text>
+    <text x="860" y="430" class="g3">1</text>
+    <text x="860" y="460" class="g2">1</text>
+    <text x="860" y="490" class="g1">ラ</text>
+    <text x="860" y="520" class="head">リ</text>
+    <text x="1020" y="200" class="g4">ル</text>
+    <text x="1020" y="230" class="g3">レ</text>
+    <text x="1020" y="260" class="g2">ロ</text>
+    <text x="1020" y="290" class="g1">ワ</text>
+    <text x="1020" y="320" class="head">ヲ</text>
+    <text x="1180" y="500" class="g3">ン</text>
+    <text x="1180" y="530" class="g2">ヴ</text>
+    <text x="1180" y="560" class="g1">カ</text>
+    <text x="1180" y="590" class="head">キ</text>
+    <text x="1340" y="80"  class="g4">1</text>
+    <text x="1340" y="110" class="g3">0</text>
+    <text x="1340" y="140" class="g2">1</text>
+    <text x="1340" y="170" class="g1">メ</text>
+    <text x="1340" y="200" class="head">モ</text>
+    <text x="1500" y="360" class="g3">ヤ</text>
+    <text x="1500" y="390" class="g2">ユ</text>
+    <text x="1500" y="420" class="g1">ヨ</text>
+    <text x="1500" y="450" class="head">ラ</text>
+    <text x="1660" y="180" class="g4">サ</text>
+    <text x="1660" y="210" class="g3">シ</text>
+    <text x="1660" y="240" class="g2">ス</text>
+    <text x="1660" y="270" class="g1">セ</text>
+    <text x="1660" y="300" class="head">ソ</text>
+    <text x="1820" y="620" class="g3">タ</text>
+    <text x="1820" y="650" class="g2">チ</text>
+    <text x="1820" y="680" class="g1">ツ</text>
+    <text x="1820" y="710" class="head">テ</text>
+    <text x="1980" y="440" class="g4">ト</text>
+    <text x="1980" y="470" class="g3">ナ</text>
+    <text x="1980" y="500" class="g2">ニ</text>
+    <text x="1980" y="530" class="g1">ヌ</text>
+    <text x="1980" y="560" class="head">ネ</text>
+    <text x="2140" y="260" class="g3">0</text>
+    <text x="2140" y="290" class="g2">1</text>
+    <text x="2140" y="320" class="g1">0</text>
+    <text x="2140" y="350" class="head">1</text>
+    <text x="2300" y="540" class="g4">ハ</text>
+    <text x="2300" y="570" class="g3">ヒ</text>
+    <text x="2300" y="600" class="g2">フ</text>
+    <text x="2300" y="630" class="g1">ヘ</text>
+    <text x="2300" y="660" class="head">ホ</text>
+    <text x="2460" y="320" class="g3">マ</text>
+    <text x="2460" y="350" class="g2">ミ</text>
+    <text x="2460" y="380" class="g1">ム</text>
+    <text x="2460" y="410" class="head">メ</text>
+    <!-- Bottom band -->
+    <text x="50"   y="800" class="g4">ア</text>
+    <text x="50"   y="830" class="g3">イ</text>
+    <text x="50"   y="860" class="g2">ウ</text>
+    <text x="50"   y="890" class="g1">エ</text>
+    <text x="50"   y="920" class="head">オ</text>
+    <text x="340"  y="880" class="g4">0</text>
+    <text x="340"  y="910" class="g3">1</text>
+    <text x="340"  y="940" class="g2">0</text>
+    <text x="340"  y="970" class="g1">ダ</text>
+    <text x="340"  y="1000" class="head">チ</text>
+    <text x="630"  y="760" class="g4">ヂ</text>
+    <text x="630"  y="790" class="g3">ヅ</text>
+    <text x="630"  y="820" class="g2">デ</text>
+    <text x="630"  y="850" class="g1">ド</text>
+    <text x="630"  y="880" class="head">ナ</text>
+    <text x="920"  y="940" class="g3">ニ</text>
+    <text x="920"  y="970" class="g2">ヌ</text>
+    <text x="920"  y="1000" class="g1">ネ</text>
+    <text x="920"  y="1030" class="head">ノ</text>
+    <text x="1210" y="820" class="g4">バ</text>
+    <text x="1210" y="850" class="g3">ビ</text>
+    <text x="1210" y="880" class="g2">ブ</text>
+    <text x="1210" y="910" class="g1">ベ</text>
+    <text x="1210" y="940" class="head">ボ</text>
+    <text x="1500" y="780" class="g4">パ</text>
+    <text x="1500" y="810" class="g3">ピ</text>
+    <text x="1500" y="840" class="g2">プ</text>
+    <text x="1500" y="870" class="g1">ペ</text>
+    <text x="1500" y="900" class="head">ポ</text>
+    <text x="1790" y="920" class="g4">ワ</text>
+    <text x="1790" y="950" class="g3">ヰ</text>
+    <text x="1790" y="980" class="g2">ヱ</text>
+    <text x="1790" y="1010" class="g1">ヲ</text>
+    <text x="1790" y="1040" class="head">ン</text>
+    <text x="2080" y="770" class="g4">0</text>
+    <text x="2080" y="800" class="g3">1</text>
+    <text x="2080" y="830" class="g2">0</text>
+    <text x="2080" y="860" class="g1">1</text>
+    <text x="2080" y="890" class="head">0</text>
+    <text x="2380" y="870" class="g4">ラ</text>
+    <text x="2380" y="900" class="g3">リ</text>
+    <text x="2380" y="930" class="g2">ル</text>
+    <text x="2380" y="960" class="g1">レ</text>
+    <text x="2380" y="990" class="head">ロ</text>
+  </g>
+</svg>

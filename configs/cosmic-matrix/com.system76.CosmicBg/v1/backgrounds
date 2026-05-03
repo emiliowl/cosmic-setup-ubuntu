@@ -1,0 +1,10 @@
+[
+    (
+        source: Path("/home/parallels/.local/share/backgrounds/matrix-rain.png"),
+        filter_method: Lanczos,
+        filter_by_theme: false,
+        rotation_frequency: 0,
+        output: "all",
+        same_on_all: true,
+    ),
+]
